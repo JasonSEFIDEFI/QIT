@@ -4,7 +4,7 @@
 
 ITQEC proposes a geometry-first approach to quantum information technology and error correction that connects mathematical reasoning, programming and scientific verification. It is intended for discussion with faculty interested in IT, AI, software development, applied mathematics and quantum information.
 
-Modern quantum information science is the foundation; the proposed innovation is the instructional sequence and computational emphasis. Rather than asking students to memorize operations, we guide them to investigate which transformations preserve information and when modeled errors can be corrected.
+Modern quantum information science is the foundation; the proposed innovation is the instructional sequence and computational emphasis. Students investigate which transformations preserve information and determine the conditions under which modeled errors can be corrected.
 
 ## Initial request
 
@@ -35,7 +35,7 @@ A pilot may use ordinary computers and open scientific software. Any data collec
 
 Jason Duran Dutton proposes to contribute as an independent researcher and student curriculum-development collaborator. Qualified faculty would provide academic oversight, evaluate correctness, define institutional requirements and determine whether an instructional pilot is appropriate. Interested students could contribute software, examples, documentation and independent verification under suitable supervision.
 
-The curriculum is informed by the [SEFI Research Programme](https://github.com/JasonSEFIDEFI/Research), but does not depend on accepting its original hypotheses. Its published research summaries and open computational artifacts may serve as optional advanced replication projects after standard QEC foundations. Unpublished full manuscripts are not included here.
+The curriculum draws on the computational methods of the [SEFI Research Programme](https://github.com/JasonSEFIDEFI/Research). Its published research summaries and open computational artifacts may serve as optional advanced replication projects after standard QEC foundations. Unpublished full manuscripts are not included here.
 
 ## Questions for faculty
 
