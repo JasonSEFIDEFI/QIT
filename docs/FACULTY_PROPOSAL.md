@@ -35,7 +35,7 @@ A pilot may use ordinary computers and open scientific software. Any data collec
 
 Jason Duran Dutton proposes to contribute as an independent researcher and student curriculum-development collaborator. Qualified faculty would provide academic oversight, evaluate correctness, define institutional requirements and determine whether an instructional pilot is appropriate. Interested students could contribute software, examples, documentation and independent verification under suitable supervision.
 
-The curriculum draws on the computational methods of the [SEFI Research Programme](https://github.com/JasonSEFIDEFI/Research). Its published research summaries and open computational artifacts may serve as optional advanced replication projects after standard QEC foundations. Unpublished full manuscripts are not included here.
+The curriculum draws on the computational methods of the [SEFI Research Programme](https://github.com/JasonSEFIDEFI/Research). Its [geometry-dependent quantum recovery results](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md) are formulated within standard quantum mechanics and are mathematically independent of the original SEFI, GWFM and DEFI physical hypotheses. The public certificates and computational artifacts may serve as optional advanced replication projects after standard QEC foundations. Unpublished full manuscripts are not included here.
 
 ## Questions for faculty
 
