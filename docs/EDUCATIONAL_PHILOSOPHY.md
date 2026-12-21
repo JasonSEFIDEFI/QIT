@@ -1,8 +1,8 @@
 # Educational philosophy: learning to think geometrically
 
-## Thesis
+## Instructional approach
 
-Teach the relationships that make information possible before treating a circuit as a sequence of instructions. The goal is not to replace established quantum mechanics; it is to develop an accessible, rigorous route into it for IT, computing and software students.
+The curriculum introduces geometric relationships and invariants before developing quantum circuits and error-correction algorithms. The instructional sequence connects established quantum information mathematics with computational exercises suitable for IT and software students.
 
 A geometric representation is meaningful only when its mathematical objects, assumptions and preserved quantities are specified. A visualization is a reasoning aid, not evidence that mathematical coordinates describe literal physical trajectories.
 
@@ -34,7 +34,7 @@ For example, students begin with a vector, compare different coordinate descript
 - **Model-dependent:** a specified encoding, disturbance model, optimization objective or simulator; results are applicable only within demonstrated assumptions.
 - **Open research:** hypotheses about emergent geometry, entities or interactions, including original SEFI/GWFM/DEFI investigations. These require independent derivation, comparison and validation.
 
-Every course, laboratory and assessment should identify which level its claims occupy. Students earn credit for sound reasoning and reproducible work, not for agreement with the initiative's founder.
+Every course, laboratory and assessment should identify which level its claims occupy. Assessment evaluates mathematical reasoning, reproducibility and interpretation of evidence.
 
 ## Learning accessibility
 
@@ -46,4 +46,3 @@ Introduce programming as a means to interrogate mathematics. Provide small depen
 
 Write assumptions before results. Establish exact identities when available. Distinguish symbolic proof, floating-point checks, statistical evidence and physical experiments. Retain negative results and record limitations. Use independent baselines and reproducible software.
 
-The educational programme invites students to challenge its assumptions and improve its methods.
