@@ -59,7 +59,7 @@ The [graduate curriculum](curriculum/PROGRAM.md) contains a provisional twelve-c
 
 The initiative is inspired by the geometric reasoning and verification practices of the [SEFI Research Programme](https://github.com/JasonSEFIDEFI/Research), including its public [geometry-dependent quantum recovery work](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md).
 
-Established quantum information science is the instructional foundation. Optional advanced research projects may examine SEFI, GWFM and DEFI hypotheses, with explicit distinctions between mathematical results, computational evidence and physical validation.
+Established quantum information science is the instructional foundation. The referenced geometry-dependent quantum recovery work uses standard quantum mechanics and does not depend on the original SEFI, GWFM or DEFI physical hypotheses. It is suitable for examination as a separate, model-specific mathematical and computational research case study. Optional foundational research is distinct from the core curriculum.
 
 ## Faculty and student collaboration
 
