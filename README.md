@@ -1,15 +1,13 @@
 # ITQEC
 **Quantum Information Technology and Error Correction · A geometry-first educational initiative**
 
-> Teach a way of thinking, not a theory to believe.
-
 ITQEC is an independent curriculum-development project initiated by **Jason Duran Dutton**, an information technology student and independent researcher. Its objective is to teach students to reason about quantum information through **structure, geometry, transformations, invariants, noise and recovery**, and to translate that reasoning into rigorous, reproducible software.
 
-[Start here: educational philosophy](docs/EDUCATIONAL_PHILOSOPHY.md) · [Proposed academic pathway](curriculum/PROGRAM.md) · [First course](courses/ITQEC-101/SYLLABUS.md) · [Try a quantum recovery lab](labs/001-code-subspaces/README.md) · [Faculty collaboration proposal](docs/FACULTY_PROPOSAL.md)
+[Educational approach](docs/EDUCATIONAL_PHILOSOPHY.md) · [Proposed academic pathway](curriculum/PROGRAM.md) · [First course](courses/ITQEC-101/SYLLABUS.md) · [Quantum recovery laboratory](labs/001-code-subspaces/README.md) · [Faculty collaboration proposal](docs/FACULTY_PROPOSAL.md)
 
-## See quantum information as structure
+## Geometric foundations of quantum information
 
-A quantum state is not merely a bit with more values. It is represented by a ray in a complex Hilbert space; encoded information may occupy a subspace of a larger space. Gates transform states, noise can disrupt their distinguishability, and recovery seeks to preserve the encoded information under specified errors.
+A pure quantum state is represented by a ray in a complex Hilbert space. A quantum error-correcting code encodes logical information in a subspace of a larger space. The curriculum examines transformations of these spaces, the effects of noise, and recovery under specified error models.
 
 | Concept | Geometry-first question | Computational activity |
 |---|---|---|
@@ -30,7 +28,7 @@ flowchart LR
     F --> A
 ```
 
-## Try the idea: a three-qubit code
+## Introductory laboratory: three-qubit bit-flip code
 
 Logical information is encoded in the two-dimensional subspace spanned by |000⟩ and |111⟩. A single bit flip moves the state into one of three distinguishable, orthogonal error subspaces.
 
@@ -57,11 +55,11 @@ The syndrome identifies the error class rather than revealing the logical amplit
 
 The [graduate curriculum](curriculum/PROGRAM.md) contains a provisional twelve-course sequence. The [first course syllabus](courses/ITQEC-101/SYLLABUS.md) is a five-unit introductory design for faculty review.
 
-## Research connection — not a prerequisite
+## Research applications
 
 The initiative is inspired by the geometric reasoning and verification practices of the [SEFI Research Programme](https://github.com/JasonSEFIDEFI/Research), including its public [geometry-dependent quantum recovery work](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md).
 
-Established quantum information science is the instructional foundation. Original SEFI, GWFM and DEFI hypotheses belong in clearly labeled optional research investigations. Students do not need to accept any proposed physical theory to participate, and successful numerical experiments are not physical validation.
+Established quantum information science is the instructional foundation. Optional advanced research projects may examine SEFI, GWFM and DEFI hypotheses, with explicit distinctions between mathematical results, computational evidence and physical validation.
 
 ## Faculty and student collaboration
 
