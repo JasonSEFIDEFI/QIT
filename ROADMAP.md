@@ -4,7 +4,7 @@
 
 - [x] Publish an independent repository and clear project mission.
 - [x] Draft a geometry-first educational philosophy.
-- [x] Draft the proposed academic pathway and ITQEC 101 syllabus.
+- [x] Draft the proposed academic pathway and QIT 101 syllabus.
 - [x] Draft a faculty collaboration proposal.
 - [x] Provide a prototype code-subspace laboratory.
 - [ ] Obtain feedback on mathematical organization and pedagogical accessibility.
@@ -18,7 +18,7 @@
 - [ ] Reproduce the lab on a separate machine and solicit independent review.
 - [ ] Prepare the faculty-facing demonstration and questions.
 
-## Second milestone: complete ITQEC 101
+## Second milestone: complete QIT 101
 
 - [ ] Build all five instructional units and reproducible labs.
 - [ ] Write notes for instructors, original assessments and feedback keys.

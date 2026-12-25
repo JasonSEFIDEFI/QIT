@@ -1,9 +1,9 @@
-# ITQEC
-**Quantum Information Technology and Error Correction · A geometry-first educational initiative**
+# QIT
+**Quantum Information Technology · A geometry-first educational initiative**
 
-ITQEC is an independent curriculum-development project initiated by **Jason Duran Dutton**, an information technology student and independent researcher. Its objective is to teach students to reason about quantum information through **structure, geometry, transformations, invariants, noise and recovery**, and to translate that reasoning into rigorous, reproducible software.
+QIT is an independent curriculum-development project initiated by **Jason Duran Dutton**, an information technology student and independent researcher. Its objective is to teach students to reason about quantum information through **structure, geometry, transformations, invariants, noise and recovery**, and to translate that reasoning into rigorous, reproducible software.
 
-[Educational approach](docs/EDUCATIONAL_PHILOSOPHY.md) · [Proposed academic pathway](curriculum/PROGRAM.md) · [First course](courses/ITQEC-101/SYLLABUS.md) · [Quantum recovery laboratory](labs/001-code-subspaces/README.md) · [Faculty collaboration proposal](docs/FACULTY_PROPOSAL.md)
+[Educational approach](docs/EDUCATIONAL_PHILOSOPHY.md) · [Proposed academic pathway](curriculum/PROGRAM.md) · [First course](courses/QIT-101/SYLLABUS.md) · [Quantum recovery laboratory](labs/001-code-subspaces/README.md) · [Faculty collaboration proposal](docs/FACULTY_PROPOSAL.md)
 
 ## Geometric foundations of quantum information
 
@@ -47,13 +47,13 @@ The syndrome identifies the error class rather than revealing the logical amplit
 
 | Stage | Intended educational outcome |
 |---|---|
-| Undergraduate elective — ITQEC 101 | Teach geometric thinking and basic quantum error correction through computation |
+| Undergraduate elective — QIT 101 | Teach geometric thinking and basic quantum error correction through computation |
 | Undergraduate concentration | Develop foundations in quantum information, programming, noise and recovery |
 | Graduate certificate | Prepare students for advanced QEC software and analysis |
 | Proposed 36-credit master's program | Develop mathematically rigorous quantum information and recovery engineering expertise |
 | Research pathway | Support open-ended, independently verifiable research |
 
-The [graduate curriculum](curriculum/PROGRAM.md) contains a provisional twelve-course sequence. The [first course syllabus](courses/ITQEC-101/SYLLABUS.md) is a five-unit introductory design for faculty review.
+The [graduate curriculum](curriculum/PROGRAM.md) contains a provisional twelve-course sequence. The [first course syllabus](courses/QIT-101/SYLLABUS.md) is a five-unit introductory design for faculty review.
 
 ## Research applications
 

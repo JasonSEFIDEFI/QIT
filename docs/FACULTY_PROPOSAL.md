@@ -2,7 +2,7 @@
 
 ## The opportunity
 
-ITQEC proposes a geometry-first approach to quantum information technology and error correction that connects mathematical reasoning, programming and scientific verification. It is intended for discussion with faculty interested in IT, AI, software development, applied mathematics and quantum information.
+QIT proposes a geometry-first approach to quantum information technology and error correction that connects mathematical reasoning, programming and scientific verification. It is intended for discussion with faculty interested in IT, AI, software development, applied mathematics and quantum information.
 
 Modern quantum information science is the foundation; the proposed innovation is the instructional sequence and computational emphasis. Students investigate which transformations preserve information and determine the conditions under which modeled errors can be corrected.
 

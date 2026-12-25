@@ -1,6 +1,6 @@
 # Proposed academic pathway
 
-**Working graduate title:** Master of Science in Quantum Information Technology and Error Correction (MSITQEC).
+**Working graduate title:** Master of Science in Quantum Information Technology (MSQIT).
 
 **Status:** Curriculum concept for faculty evaluation. No university approval, admissions availability, accreditation or actual degree offering is implied. Credits, codes and course sequencing are provisional.
 
@@ -25,7 +25,7 @@ A completer should be able to:
 
 | Stage | Scope | Proposed credits |
 |---|---|---:|
-| Introductory elective | ITQEC 101 | 3 |
+| Introductory elective | QIT 101 | 3 |
 | Undergraduate concentration | Introductory geometry, programming, quantum information and introductory QEC sequence | 12 |
 | Graduate certificate | Selected first-five graduate courses, subject to institutional requirements | 15 |
 | Master's degree | Twelve graduate courses including research capstone | 36 |
@@ -37,18 +37,18 @@ Each course is proposed as three semester credit hours. Prerequisite codes below
 
 | Course | Proposed title | Prerequisite concept | Major assessed product |
 |---|---|---|---|
-| ITQEC 501 | Geometric Foundations of Information | Bridge readiness | Derive and test invariants in vector spaces |
-| ITQEC 502 | Computational Linear Algebra and Quantum Programming | 501 | Complex matrix and quantum-state simulator |
-| ITQEC 503 | Geometry of Quantum States and Information Theory | 501–502 | State discrimination and entropy analysis |
-| ITQEC 504 | Operators, Symmetries and Quantum Dynamics | 502–503 | Unitary dynamics and symmetry verification |
-| ITQEC 505 | Quantum Noise, Channels and Open Systems | 503–504 | Channel simulation and positivity/trace checks |
-| ITQEC 506 | Quantum Error Correction I | 505 | Encoding, syndrome and recovery for stabilizer codes |
-| ITQEC 507 | Quantum Error Correction II | 506 | Decoder comparison for a specified code family |
-| ITQEC 508 | Quantum Recovery and Optimization | 505–506 | Optimize recovery and audit objective/constraints |
-| ITQEC 509 | Fault Tolerance and Quantum Systems Architecture | 507 | Analyze logical-error and resource tradeoffs |
-| ITQEC 510 | AI-Assisted Decoding and Geometric Research Methods | 507–508 | Compare a learned decoder to a non-ML baseline |
-| ITQEC 511 | Scientific Computing, Verification and Research Design | 508–510 | Preregistered replication or falsification protocol |
-| ITQEC 512 | Graduate Research Capstone | 501–511 | Reproducible research software, report and defense |
+| QIT 501 | Geometric Foundations of Information | Bridge readiness | Derive and test invariants in vector spaces |
+| QIT 502 | Computational Linear Algebra and Quantum Programming | 501 | Complex matrix and quantum-state simulator |
+| QIT 503 | Geometry of Quantum States and Information Theory | 501–502 | State discrimination and entropy analysis |
+| QIT 504 | Operators, Symmetries and Quantum Dynamics | 502–503 | Unitary dynamics and symmetry verification |
+| QIT 505 | Quantum Noise, Channels and Open Systems | 503–504 | Channel simulation and positivity/trace checks |
+| QIT 506 | Quantum Error Correction I | 505 | Encoding, syndrome and recovery for stabilizer codes |
+| QIT 507 | Quantum Error Correction II | 506 | Decoder comparison for a specified code family |
+| QIT 508 | Quantum Recovery and Optimization | 505–506 | Optimize recovery and audit objective/constraints |
+| QIT 509 | Fault Tolerance and Quantum Systems Architecture | 507 | Analyze logical-error and resource tradeoffs |
+| QIT 510 | AI-Assisted Decoding and Geometric Research Methods | 507–508 | Compare a learned decoder to a non-ML baseline |
+| QIT 511 | Scientific Computing, Verification and Research Design | 508–510 | Preregistered replication or falsification protocol |
+| QIT 512 | Graduate Research Capstone | 501–511 | Reproducible research software, report and defense |
 
 ## Instruction and evaluation
 
